@@ -42,19 +42,14 @@ Download the Real-MFF dataset and place it in the ``'./train_data/'`` directory 
         ├── ...
  ```
 
-**3. REUFuse Training**
-
-Run 
-```
-python train.py
-```
-and the trained model is available in ``'./weights/'``.
 
 ### 🏄 Testing
 
 **1. Test datasets**
 
-The test datasets used in the paper have been stored in ``'./test_img/Lytro'``, ``'./test_img/MFFW'``, ``'./test_img/MFI-WHU'`` and ``'./test_img/Road-MF'`` .
+**We have uploaded all fusion results for the four datasets.**
+
+The test datasets used in the paper have been stored in ``'./test_img/Lytro'``, ``'./test_img/MFFW'``, ``'./test_img/MFI-WHU'`` and ``'./test_img/Road-MF'`` . 
 
 **2. REUFuse Testing**
 

@@ -22,7 +22,7 @@ class FConv(nn.Module):
 
         self.conv1 = fn.Fconv_PCA(kernel_size, inNum=input_nc, outNum=n_feats // tranNum, tranNum=tranNum,
                                   inP=inP, padding=(kernel_size - 1) // 2, ifIni=1, Smooth=Smooth, iniScale=iniScale)
-        # 第二个卷积层：不参与训练，仅用于旋转后的卷积
+       
         self.conv2 = fn.Fconv_PCA_out(kernel_size, n_feats // tranNum, input_nc, tranNum, inP=inP,
                                       padding=(kernel_size - 1) // 2, ifIni=0, Smooth=Smooth, iniScale=iniScale)
         self.act = nn.Sequential(
@@ -154,7 +154,7 @@ class FConvLayer(nn.Module):
         self.conv1 = fn.Fconv_PCA(kernel_size, inNum=n_feats // tranNum, outNum=n_feats // tranNum, tranNum=tranNum,
                                   inP=inP, padding=(kernel_size - 1) // 2, ifIni=0, Smooth=Smooth, iniScale=iniScale,
                                   bias=False)
-        # 第二个卷积层：不参与训练，仅用于旋转后的卷积
+       
         self.conv2 = fn.Fconv_PCA(kernel_size, n_feats // tranNum, n_feats // tranNum, tranNum, inP=inP,
                                   padding=(kernel_size - 1) // 2, ifIni=0, Smooth=Smooth, iniScale=iniScale, bias=False)
         self.act = nn.Sequential(
